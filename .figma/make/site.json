@@ -1,0 +1,10 @@
+{
+  "description": "Manage inventory and pricing with product images, supplier details, and purchase info to streamline stock control and supplier tracking.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
